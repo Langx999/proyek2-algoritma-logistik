@@ -1,0 +1,2 @@
+# Opsional tetapi sangat disarankan untuk mempercepat DP 500-2.000 barang.
+numpy>=1.26

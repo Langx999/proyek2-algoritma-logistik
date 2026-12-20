@@ -1,0 +1,18 @@
+PROYEK 2 - HASIL UJI DATASET DOSEN
+
+Lingkungan benchmark: Linux x86_64, Python 3.13.5, Intel Xeon Platinum 8573C, 3 CPU tersedia untuk proses.
+
+Ringkasan:
+- Dijkstra: 5.000 simpul / 50.000 edge, 2,010 ms, 39,087 MB, cost 134.
+- D&C/Floyd-Warshall: sampai 250 simpul diukur (116,756 ms pada 250); 1.000 dan 5.000 dilewati oleh pengaman karena O(V^3).
+- Dynamic Programming: 2.000 barang, W=20.000, 209,358 ms, 41,347 MB, urgency 367.476 (optimum DP).
+- Backtracking: 2.000 barang, 585,240 ms, 4,337 MB, urgency 365.602 sementara setelah 10.000 state; optimum belum terbukti.
+
+Peringatan:
+1. Hasil ini berasal dari runner, bukan komputer atau HP milik mahasiswa.
+2. HP/tablet belum diuji secara fisik.
+3. tracemalloc mengukur alokasi Python yang terlacak, bukan seluruh RAM OS atau memori native.
+4. Backtracking pada 100/500/2.000 barang berhenti pada batas 10.000 state; jangan tulis sebagai optimum.
+5. DP mengikuti batas berat dan urgency 0/1 Knapsack; Backtracking juga menegakkan mandatory/forbidden partner, jadi kendala keduanya berbeda.
+
+NIM pada dokumen Word masih perlu diisi sendiri sebelum dikumpulkan.
